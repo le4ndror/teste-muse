@@ -1,11 +1,11 @@
 :root {
-  --yellow: #ffc61a;
-  --yellow-dark: #f2ad00;
+  --yellow: #1c7832;
+  --yellow-dark: #145c27;
   --ink: #25282b;
   --muted: #6f7478;
   --white: #ffffff;
-  --cream: #fff7dc;
-  --shadow: 0 28px 70px rgba(112, 74, 0, .28);
+  --cream: #e9f4ea;
+  --shadow: 0 28px 70px rgba(8, 52, 22, .34);
 }
 
 * { box-sizing: border-box; }
@@ -19,8 +19,9 @@ body {
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--ink);
   background:
-    radial-gradient(circle at 15% 10%, rgba(255,255,255,.35), transparent 28rem),
-    var(--yellow);
+    radial-gradient(circle at 15% 10%, rgba(255,255,255,.22), transparent 28rem),
+    radial-gradient(circle at 88% 90%, rgba(0,0,0,.22), transparent 30rem),
+    linear-gradient(145deg, #238a3d, var(--yellow) 55%, #125726);
 }
 
 a { color: inherit; }
@@ -142,6 +143,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .button-primary {
   border-color: var(--yellow);
   background: var(--yellow);
+  color: var(--white);
 }
 
 .button-outline { background: transparent; }
@@ -155,7 +157,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .blob {
   position: absolute;
   inset: -120px -110px -40px 4%;
-  background: var(--yellow);
+  background: linear-gradient(150deg, #2b9a48, var(--yellow) 55%, #125726);
   border-radius: 58% 0 0 62% / 48% 0 0 58%;
   transform: rotate(-3deg);
 }
@@ -188,7 +190,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
   border: 10px solid rgba(255,255,255,.94);
   border-radius: 46% 54% 48% 52% / 34% 38% 62% 66%;
   background: var(--yellow);
-  box-shadow: 0 28px 55px rgba(112, 74, 0, .28);
+  box-shadow: 0 28px 55px rgba(8, 52, 22, .32);
   transform: translateX(-50%) rotate(1deg);
 }
 
@@ -247,7 +249,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
   z-index: 4;
 }
 
-.badge-js { top: 64px; left: 2px; color: #d99a00; }
+.badge-js { top: 64px; left: 2px; color: var(--yellow-dark); }
 .badge-html { top: 104px; right: 2px; animation-delay: .7s; }
 .badge-css { right: 14px; bottom: 92px; color: #246bce; animation-delay: 1.3s; }
 
@@ -317,6 +319,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .filter.active {
   border-color: var(--yellow);
   background: var(--yellow);
+  color: var(--white);
 }
 
 .project-grid {
@@ -349,8 +352,8 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
   font-weight: 800;
 }
 
-.project-yellow { background: var(--yellow); }
-.project-dark { background: var(--ink); color: var(--yellow); }
+.project-yellow { background: var(--yellow); color: var(--white); }
+.project-dark { background: var(--ink); color: #57c878; }
 .project-cream { background: var(--cream); }
 
 .project h3, .project p, .project a { margin-left: 24px; margin-right: 24px; }
