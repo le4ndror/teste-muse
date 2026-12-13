@@ -149,7 +149,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 
 .hero-visual {
   position: relative;
-  min-height: 520px;
+  min-height: 590px;
 }
 
 .blob {
@@ -174,23 +174,22 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
 .portrait {
   position: absolute;
   z-index: 2;
-  inset: 30px 2% 0 12%;
-  display: grid;
-  place-items: center;
+  inset: 0;
 }
 
 .photo-frame {
   position: absolute;
-  top: -18px;
-  width: min(350px, 82%);
-  height: 470px;
+  top: 0;
+  left: 50%;
+  width: min(325px, 78%);
+  height: 445px;
   margin: 0;
   overflow: hidden;
   border: 10px solid rgba(255,255,255,.94);
   border-radius: 46% 54% 48% 52% / 34% 38% 62% 66%;
   background: var(--yellow);
   box-shadow: 0 28px 55px rgba(112, 74, 0, .28);
-  transform: rotate(1.5deg);
+  transform: translateX(-50%) rotate(1deg);
 }
 
 .photo-frame img {
@@ -198,16 +197,17 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 28%;
+  object-position: center 16%;
   filter: saturate(1.05) contrast(1.03);
 }
 
 .code-window {
   position: absolute;
-  left: -8px;
-  bottom: 18px;
-  width: min(350px, 88%);
-  padding: 24px 26px 28px;
+  z-index: 3;
+  left: 0;
+  bottom: 4px;
+  width: min(325px, 84%);
+  padding: 20px 24px 24px;
   border-radius: 20px;
   background: rgba(28, 31, 35, .96);
   color: #f5f5f5;
@@ -243,9 +243,13 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); }
   animation: float 4s ease-in-out infinite;
 }
 
-.badge-js { top: 58px; left: 0; color: #d99a00; }
-.badge-html { top: 118px; right: 0; animation-delay: .7s; }
-.badge-css { right: 18px; bottom: 72px; color: #246bce; animation-delay: 1.3s; }
+.badge {
+  z-index: 4;
+}
+
+.badge-js { top: 64px; left: 2px; color: #d99a00; }
+.badge-html { top: 104px; right: 2px; animation-delay: .7s; }
+.badge-css { right: 14px; bottom: 92px; color: #246bce; animation-delay: 1.3s; }
 
 @keyframes float {
   0%, 100% { transform: translateY(0) rotate(-2deg); }
@@ -425,14 +429,14 @@ footer a { font-weight: 700; text-decoration: none; }
   }
 
   .hero-visual {
-    min-height: 470px;
+    min-height: 565px;
     margin-top: 34px;
   }
 
   .blob { inset: 0 -70px -30px 8%; }
-  .portrait { inset: 20px 0 0 4%; }
-  .photo-frame { top: -8px; width: min(310px, 82%); height: 420px; }
-  .code-window { left: 0; bottom: 8px; }
+  .portrait { inset: 0; }
+  .photo-frame { top: 0; width: min(310px, 82%); height: 430px; }
+  .code-window { left: 0; bottom: 0; }
 
   .about { grid-template-columns: 1fr; }
   .about > p:not(.eyebrow) { grid-column: 1; grid-row: auto; margin-top: 22px; }
