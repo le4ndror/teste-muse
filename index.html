@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Leandro — desenvolvimento web, inteligência artificial, eletrônica e robótica.">
+  <title>Leandro | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <a class="logo" href="#inicio" aria-label="Voltar ao início">Leandro<span>.</span></a>
+
+      <button class="menu-button" id="menuButton" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Desenvolvedor web • IA • Robótica</p>
+        <h1>Olá, meu nome<br>é Leandro</h1>
+        <p class="hero-description">
+          Crio sites, aplicações e projetos que unem programação,
+          eletrônica e ideias criativas. Aqui você encontra um pouco
+          do que venho construindo e aprendendo.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Projetos</a>
+          <a class="button button-outline" href="https://github.com/le4ndror" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="blob"></div>
+        <div class="portrait">
+          <div class="avatar">L</div>
+          <div class="code-window">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <code>
+              <span class="code-purple">const</span> leandro = {<br>
+              &nbsp;&nbsp;codigo: <span class="code-green">"web"</span>,<br>
+              &nbsp;&nbsp;ideias: <span class="code-green">"IA + robótica"</span>,<br>
+              &nbsp;&nbsp;criando: <span class="code-orange">true</span><br>
+              };
+            </code>
+          </div>
+          <span class="badge badge-js">JS</span>
+          <span class="badge badge-html">&lt;/&gt;</span>
+          <span class="badge badge-css">CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about reveal" id="sobre">
+      <p class="eyebrow">Sobre mim</p>
+      <h2>Tecnologia com criatividade</h2>
+      <p>
+        Sou estudante e desenvolvedor interessado em programação web,
+        inteligência artificial, eletrônica e robótica. Gosto de transformar
+        ideias em projetos reais, testando, aprendendo e melhorando a cada versão.
+      </p>
+      <div class="skills" aria-label="Habilidades">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>Python</span><span>Git &amp; GitHub</span><span>Eletrônica</span>
+      </div>
+    </section>
+
+    <section class="section projects reveal" id="projetos">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Portfólio</p>
+          <h2>Meus projetos</h2>
+        </div>
+        <div class="filters" aria-label="Filtrar projetos">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="web">Web</button>
+          <button class="filter" data-filter="tech">Tech</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project" data-category="web">
+          <div class="project-image project-yellow"><span>LEIAH</span></div>
+          <h3>Site LEIAH</h3>
+          <p>Site institucional para apresentar o laboratório, seus projetos e iniciativas.</p>
+          <a href="https://github.com/le4ndror/Site-Leiah" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a>
+        </article>
+
+        <article class="project" data-category="tech">
+          <div class="project-image project-dark"><span>IA</span></div>
+          <h3>IA e Robótica</h3>
+          <p>Experimentos e aplicações que conectam software, sensores e automação.</p>
+          <a href="https://github.com/le4ndror" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a>
+        </article>
+
+        <article class="project" data-category="web">
+          <div class="project-image project-cream"><span>&lt;/&gt;</span></div>
+          <h3>Aplicações Web</h3>
+          <p>Interfaces, sistemas e páginas criadas com HTML, CSS e JavaScript.</p>
+          <a href="https://github.com/le4ndror" target="_blank" rel="noopener noreferrer">Ver no GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact reveal" id="contato">
+      <p class="eyebrow">Contato</p>
+      <h2>Vamos criar algo juntos?</h2>
+      <p>Você pode acompanhar meus projetos no GitHub ou falar comigo pelo Instagram do laboratório.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://github.com/le4ndror" target="_blank" rel="noopener noreferrer">Meu GitHub</a>
+        <a class="button button-outline" href="https://www.instagram.com/leiah.ifce" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> Leandro</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
